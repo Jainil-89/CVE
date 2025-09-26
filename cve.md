@@ -32,7 +32,7 @@ A Cross-Site Scripting (XSS) vulnerability in the `tawk.to` chat widget (version
 ## Affected Product(s) & Versions
 
 
-- **Vendor:** `tawk.to`  
+- **Vendor:** [Tawk.to](https://www.tawk.to/)  
 - **Product:** `Live Chat Support Widget`  
 - **Affected versions:** `https://embed.tawk.to/5c01891340105007f37a70b9/default`  
 
